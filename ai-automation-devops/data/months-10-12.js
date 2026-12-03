@@ -177,7 +177,7 @@ window.ROADMAP_DATA.months.push(...[
       ],
       [
         "Agent workflows belong in GitOps review",
-        "Keep agentic Markdown sources and generated Actions YAML versioned together; CI validates compilation and policy. Do not let agents silently update production workflows."
+        "Keep agentic Markdown sources and generated Actions YAML versioned together; CI validates compilation and policy. Do not let agents silently update production workflows. Pin the compiler and effective model/routing policy as well: gh-aw v1.2.3 pre-release changed implicit routing to cost-oriented auto for eligible workflows."
       ]
     ],
     "practitioner": [
@@ -222,7 +222,7 @@ window.ROADMAP_DATA.months.push(...[
           "Do not store mutable app data in the playbook; mount restored data paths explicitly.",
           "Run against a VM or disposable host first.",
           "Target: `ansible-playbook` + `task up` reaches healthy services with no hand edits.",
-          "Capture every manual fix as a playbook change, then rebuild again."
+          "Capture every manual fix as a playbook change, then rebuild again. For existing agentic Actions workflows, recompile with the pinned gh-aw version and compare generated YAML, permissions and effective routing before upgrading."
         ]
       },
       {
