@@ -239,64 +239,30 @@ window.ROADMAP_DATA = {
     "org": "GitHub",
     "date": "2026-10-28",
     "url": "https://github.blog/changelog/2026-10-28-build-shared-workflows-for-your-team-with-copilot-automations/"
+  },
+  "ghaw_nov": {
+    "title": "GitHub Agentic Workflows weekly update — November 16",
+    "org": "GitHub",
+    "date": "2026-11-16",
+    "url": "https://github.github.com/gh-aw/blog/2026-11-16-weekly-update/"
   }
 },
   signals: [
   {
-    "date": "2026-10-28",
-    "kind": "GA / reproducible automation",
-    "title": "GitHub Agentic Workflows is now GA",
-    "why": "Agent instructions in Markdown compile to ordinary Actions YAML, with read-only default, sandbox/firewall and validated safe outputs. The strongest new fit for your GitOps-first approach is an agentic repo-maintenance workflow you can audit in CI.",
-    "consequence": "Move a minimal read-only CI failure triage experiment into the next practical sprint. Retain Temporal for cross-service durable state; do not substitute GitHub Actions for that.",
-    "source": "aw_ga"
+    "date": "2026-11-16",
+    "kind": "Reproducibility / breaking change",
+    "title": "Implicit agent routing can change on compiler upgrade",
+    "why": "The gh-aw v1.2.3 pre-release changes eligible unspecified Copilot routing to cost-oriented automatic selection. Identical workflow Markdown need not imply identical execution behavior.",
+    "consequence": "Pin compiler and effective routing policy; inspect generated YAML and rerun canaries before upgrades. Do not install a pre-release just for this exercise.",
+    "source": "ghaw_nov"
   },
   {
-    "date": "2026-10-28",
-    "kind": "Routing / cost",
-    "title": "Copilot Fusion routes and orchestrates models",
-    "why": "GitHub reports strong coding-agent benchmark efficiency for Fusion, but its scores are vendor-reported and its billing charges for every invoked model. This is an excellent benchmark baseline, not evidence that custom routing is always obsolete.",
-    "consequence": "Benchmark Fusion Standard against a fixed-model agent on 4 real tasks. Measure human review minutes, premium requests and quality. Keep privacy-aware routing for personal data.",
-    "source": "fusion"
-  },
-  {
-    "date": "2026-10-28",
-    "kind": "Local inference / privacy",
-    "title": "Fusion can route to selected local models experimentally",
-    "why": "CLI can use a manually configured OpenAI-compatible local model on Linux; however routing decisions still involve the cloud, and local inference does not imply an offline session.",
-    "consequence": "Test the GX10 endpoint as an optional Copilot CLI backend, but keep private-document agents on an entirely local path and retain your independent model canaries.",
-    "source": "fusion_local"
-  },
-  {
-    "date": "2026-10-28",
-    "kind": "Hosted execution / cost",
-    "title": "Connected cloud agents now have resumable sandboxes",
-    "why": "GitHub has unified cloud sessions across clients and moved sandbox compute into a shared Actions entitlement, with sandbox billing beginning in November. The practical change is an additional deployment option, not a replacement for reproducible environments.",
-    "consequence": "Add a cloud-vs-local comparison with an explicit monthly spending ceiling. Never assume free cloud sandbox execution.",
+    "date": "2026-11-19",
+    "kind": "Cost / confirmed date",
+    "title": "Cloud sandbox billing begins November 23",
+    "why": "GitHub clarified the billing start date in its October announcement. Shared compute entitlement is not unlimited free execution.",
+    "consequence": "Retain the existing cost ceiling and local-first comparison; check actual entitlement before running.",
     "source": "cloud"
-  },
-  {
-    "date": "2026-10-28",
-    "kind": "Feedback loops",
-    "title": "Copilot Automations can propose improvements from outcomes",
-    "why": "Labels corrected, review comments accepted and PRs merged can serve as feedback signals, with proposed workflow changes requiring approval. These signals are useful but are noisy proxies for correctness.",
-    "consequence": "Month 2 evals gain a feedback-to-proposal loop; no automatic promotion of prompts or agent permissions.",
-    "source": "auto_feedback"
-  },
-  {
-    "date": "2026-10-13",
-    "kind": "Practitioner engineering",
-    "title": "At high agent throughput, source control and CI become bottlenecks",
-    "why": "Anthropic reports internal merges increasing from roughly 2,500/day in May to over 30,000/day in September. The scale is not your goal; the lesson is to optimize isolation, integration and verification rather than agent count.",
-    "consequence": "Month 9 reinforces one integration owner, read-only explorers, protected test oracles and explicit review budgets.",
-    "source": "anthropic_scion"
-  },
-  {
-    "date": "2026-10-22",
-    "kind": "Hardware / skip",
-    "title": "Eight-node Spark clusters are technically impressive but irrelevant to this budget",
-    "why": "NVIDIA demonstrated eight-node Spark inference and routing gains; the benchmark requires a multi-node cluster unlike your GX10 + RTX 3090 setup.",
-    "consequence": "Keep a two-worker independent request-routing experiment. Do not pursue distributed tensor parallelism or extra hardware.",
-    "source": "spark_8"
   }
 ],
   months: [],
